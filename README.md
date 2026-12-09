@@ -1,25 +1,29 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&random=false&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Rafiu+Sidqi;Junior+Backend+Developer)](https://git.io/typing-svg)
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.14%20million%20lines%20of%20code-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C142%20hrs%209%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-471%20hrs%202%20mins-blue?style=flat)
+
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.15%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5570 commits        ██████████░░░░░░░░░░░░░░░   40.87 % 
-🌆 Daytime                6674 commits        ████████████░░░░░░░░░░░░░   48.98 % 
+🌞 Morning                5583 commits        ██████████░░░░░░░░░░░░░░░   40.93 % 
+🌆 Daytime                6674 commits        ████████████░░░░░░░░░░░░░   48.93 % 
 🌃 Evening                897 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
-🌙 Night                  486 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 % 
+🌙 Night                  486 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   2302 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
-Tuesday                  3025 commits        ██████░░░░░░░░░░░░░░░░░░░   22.20 % 
-Wednesday                2348 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
-Thursday                 2732 commits        █████░░░░░░░░░░░░░░░░░░░░   20.05 % 
-Friday                   1974 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
-Saturday                 478 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 % 
-Sunday                   768 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+Monday                   2302 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.88 % 
+Tuesday                  3025 commits        ██████░░░░░░░░░░░░░░░░░░░   22.18 % 
+Wednesday                2361 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+Thursday                 2732 commits        █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
+Friday                   1974 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.47 % 
+Saturday                 478 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
+Sunday                   768 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
 ```
 
 
@@ -79,5 +83,5 @@ Dart                     5 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 09/12/2026 01:53:40 UTC
+ Last Updated on 09/12/2026 09:30:16 UTC
 <!--END_SECTION:waka-->
