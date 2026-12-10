@@ -31,43 +31,42 @@ Sunday                   768 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Go                       3 hrs 56 mins       ███████████████░░░░░░░░░░   61.61 % 
-TypeScript               1 hr 10 mins        █████░░░░░░░░░░░░░░░░░░░░   18.36 % 
-Python                   53 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
-PowerShell               10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
-Markdown                 5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
+Go                       4 hrs 7 mins        ███████████░░░░░░░░░░░░░░   42.30 % 
+Python                   2 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
+TypeScript               2 hrs 10 mins       ██████░░░░░░░░░░░░░░░░░░░   22.38 % 
+YAML                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
+PowerShell               8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 8 mins        ████████████░░░░░░░░░░░░░   49.32 % 
-Claude Code              3 hrs 2 mins        ████████████░░░░░░░░░░░░░   47.53 % 
-Hermes Agent             12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
+VS Code                  6 hrs 30 mins       █████████████████░░░░░░░░   66.80 % 
+Claude Code              3 hrs 2 mins        ████████░░░░░░░░░░░░░░░░░   31.17 % 
+Hermes Agent             11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
 
 💻 Operating System: 
-Windows                  6 hrs 23 mins       █████████████████████████   100.00 % 
+Windows                  9 hrs 44 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 8 mins (64.97%)
+⏱ AI Coding Time: 3 hrs 46 mins (38.85%)
 
-✍️ 374 lines written by AI, 123 lines written by hand (75.25% AI-written)
+✍️ 237 lines written by AI, 3,161 lines written by hand (6.97% AI-written)
 
-🔤 1,143,889 Input Tokens, 237,549 Output Tokens
+🔤 1,053,648 Input Tokens, 220,514 Output Tokens
 
-💵 $52.51 Estimated AI Cost This Week
+💵 $49.60 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 15 AI Prompts
+🧠 5 AI Sessions, 14 AI Prompts
 
-DeepSeek                 285 lines           ███████████████░░░░░░░░░░   61.16 % 
-Vscode                   91 lines            █████░░░░░░░░░░░░░░░░░░░░   19.53 % 
-Hermes-Agent             90 lines            █████░░░░░░░░░░░░░░░░░░░░   19.31 % 
+DeepSeek                 285 lines           ██████████████████████░░░   86.63 % 
+Hermes-Agent             44 lines            ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 75.25% of written lines came from AI
-📝 Concise Prompter — average 387 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 22.07% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 6.97% of written lines came from AI
+📝 Concise Prompter — average 405 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🔍 Hands-On Reviewer — 92.62% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -83,5 +82,5 @@ Dart                     5 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 09/12/2026 09:30:16 UTC
+ Last Updated on 10/12/2026 12:53:49 UTC
 <!--END_SECTION:waka-->
