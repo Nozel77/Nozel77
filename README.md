@@ -9,17 +9,17 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                5586 commits        ██████████░░░░░░░░░░░░░░░   41.05 % 
-🌆 Daytime                6638 commits        ████████████░░░░░░░░░░░░░   48.78 % 
+🌞 Morning                5590 commits        ██████████░░░░░░░░░░░░░░░   41.06 % 
+🌆 Daytime                6638 commits        ████████████░░░░░░░░░░░░░   48.76 % 
 🌃 Evening                898 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
 🌙 Night                  487 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   2287 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
-Tuesday                  3010 commits        ██████░░░░░░░░░░░░░░░░░░░   22.12 % 
-Wednesday                2358 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.33 % 
+Monday                   2287 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
+Tuesday                  3014 commits        ██████░░░░░░░░░░░░░░░░░░░   22.14 % 
+Wednesday                2358 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.32 % 
 Thursday                 2732 commits        █████░░░░░░░░░░░░░░░░░░░░   20.07 % 
 Friday                   1975 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
 Saturday                 479 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
@@ -31,40 +31,40 @@ Sunday                   768 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   2 hrs 22 mins       ██████████░░░░░░░░░░░░░░░   41.74 % 
-TypeScript               1 hr 33 mins        ███████░░░░░░░░░░░░░░░░░░   27.42 % 
-YAML                     44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.93 % 
-Markdown                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
-JSON                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+Python                   2 hrs 43 mins       ██████████░░░░░░░░░░░░░░░   38.69 % 
+TypeScript               1 hr 33 mins        ██████░░░░░░░░░░░░░░░░░░░   22.08 % 
+YAML                     47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
+Go                       46 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.98 % 
+Text                     44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 27 mins       ████████████████████░░░░░   78.41 % 
-Claude Code              1 hr 13 mins        █████░░░░░░░░░░░░░░░░░░░░   21.59 % 
+VS Code                  5 hrs 51 mins       █████████████████████░░░░   82.96 % 
+Claude Code              1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.04 % 
 
 💻 Operating System: 
-Windows                  5 hrs 41 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 3 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 13 mins (21.59%)
+⏱ AI Coding Time: 1 hr 27 mins (20.71%)
 
-✍️ 125 lines written by AI, 3,042 lines written by hand (3.95% AI-written)
+✍️ 139 lines written by AI, 3,246 lines written by hand (4.11% AI-written)
 
-🔤 317,195 Input Tokens, 41,698 Output Tokens
+🔤 401,407 Input Tokens, 54,105 Output Tokens
 
-💵 $17.24 Estimated AI Cost This Week
+💵 $19.63 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 5 AI Prompts
+🧠 5 AI Sessions, 8 AI Prompts
 
-DeepSeek                 152 lines           █████████████████████████   100.00 % 
+DeepSeek                 166 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 3.95% of written lines came from AI
-📚 Verbose Prompter — average 14,098 characters per prompt
+🧑‍💻 Mostly Hands-On — 4.11% of written lines came from AI
+📚 Verbose Prompter — average 6,352 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 96.34% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 96.22% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -80,5 +80,5 @@ Dart                     5 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 12:19:52 UTC
+ Last Updated on 15/12/2026 18:14:29 UTC
 <!--END_SECTION:waka-->
