@@ -1,8 +1,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&random=false&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Rafiu+Sidqi;Junior+Backend+Developer)](https://git.io/typing-svg)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C159%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C162%20hrs%2020%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-475%20hrs%2026%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-478%20hrs%206%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.21%20million%20lines%20of%20code-blue?style=flat)
 
@@ -31,28 +31,28 @@ Sunday                   768 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   6 hrs 9 mins        ███████████████████░░░░░░   74.17 % 
-Other                    44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.88 % 
-JSON                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
-Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
-YAML                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+Python                   5 hrs 6 mins        ██████████████████░░░░░░░   70.89 % 
+Other                    44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
+JSON                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
+Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+YAML                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 15 mins       █████████████░░░░░░░░░░░░   51.27 % 
-VS Code                  3 hrs 10 mins       ██████████░░░░░░░░░░░░░░░   38.19 % 
-Antigravity              51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.27 % 
-Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+Claude Code              4 hrs 15 mins       ███████████████░░░░░░░░░░   59.18 % 
+VS Code                  2 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   28.65 % 
+Antigravity              51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
+Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 
 💻 Operating System: 
-Windows                  8 hrs 18 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 11 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 3 mins (72.89%)
+⏱ AI Coding Time: 6 hrs 3 mins (84.14%)
 
-✍️ 3,099 lines written by AI, 210 lines written by hand (93.65% AI-written)
+✍️ 3,099 lines written by AI, 97 lines written by hand (96.96% AI-written)
 
 🔤 4,006,643 Input Tokens, 554,674 Output Tokens
 
@@ -66,10 +66,10 @@ Haiku                    152 lines           █░░░░░░░░░░�
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.65% of written lines came from AI
+🤖 AI-Driven — 96.96% of written lines came from AI
 📚 Verbose Prompter — average 3,439 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 6.92% of changed lines were hand-edited
+🚀 High AI Trust — 3.43% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -85,5 +85,5 @@ Dart                     5 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 04:35:47 UTC
+ Last Updated on 26/12/2026 04:33:46 UTC
 <!--END_SECTION:waka-->
