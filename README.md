@@ -31,26 +31,26 @@ Sunday                   768 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   5 hrs 6 mins        ██████████████████░░░░░░░   70.89 % 
-Other                    44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
-JSON                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
-Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
-YAML                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
+Python                   5 hrs 13 mins       ██████████████████░░░░░░░   71.35 % 
+Other                    44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.09 % 
+JSON                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
+Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
+YAML                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.02 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 15 mins       ███████████████░░░░░░░░░░   59.18 % 
-VS Code                  2 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   28.65 % 
-Antigravity              51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
+Claude Code              4 hrs 15 mins       ███████████████░░░░░░░░░░   58.25 % 
+VS Code                  2 hrs 10 mins       ███████░░░░░░░░░░░░░░░░░░   29.77 % 
+Antigravity              51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
 Antigravity Desktop      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 
 💻 Operating System: 
-Windows                  7 hrs 11 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 18 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 3 mins (84.14%)
+⏱ AI Coding Time: 6 hrs 3 mins (82.82%)
 
 ✍️ 3,099 lines written by AI, 97 lines written by hand (96.96% AI-written)
 
@@ -69,7 +69,7 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 🤖 AI-Driven — 96.96% of written lines came from AI
 📚 Verbose Prompter — average 3,439 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 3.43% of changed lines were hand-edited
+🚀 High AI Trust — 3.89% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -85,5 +85,5 @@ Dart                     5 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 04:33:46 UTC
+ Last Updated on 27/12/2026 04:12:02 UTC
 <!--END_SECTION:waka-->
